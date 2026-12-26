@@ -13,10 +13,10 @@ export const projects = [
     name:'RelayFlow', repo:'RelayFlow', categories:['networks'], label:'Secure file transfer',
     stack:['C++17','TCP','TLS 1.3','SQLite'],
     intro:'A secure file transfer tool that resumes after a crash. In eight local restart tests, every recovered file matched the original.',
-    demo:'https://relayflow-murshid.onrender.com/', evidence:'benchmarks/PIPELINING.md', evidenceText:'Check the benchmarks',
+    demo:'https://relayflow-lab.onrender.com/', evidence:'benchmarks/PIPELINING.md', evidenceText:'Check the benchmarks',
     problem:'A receiver can store part of a file, then crash before the sender gets an acknowledgement. The sender has to determine which bytes are safe to skip.',
     approach:'I built a Linux client and server with mutual TLS, bounded transfers, and persistent SQLite checkpoints. The receiver verifies each chunk, and both sides check the final file digest.',
-    result:'Across eight restart trials with 4 MiB files on Linux loopback, the client skipped the saved 64 KiB each time. The recovered files matched the original SHA-256 digest. The demo lets you vary the number of chunks in flight.',
+    result:'Across eight restart trials with 4 MiB files on Linux loopback, the client skipped the saved 64 KiB each time. The recovered files matched the original SHA-256 digest. The demo opens with recorded results. After inactivity, the live engine can take a minute or longer to start.',
   },
   {
     name:'VerifyFlow', repo:'agentic-ai', categories:['backend','ai'], label:'Payment verification',
